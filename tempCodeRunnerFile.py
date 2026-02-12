@@ -1,0 +1,5 @@
+  # img1=Image.open(r"Images\studentDetails\student_02.jpg")
+        # img1=img1.resize((450,100),Image.ANTIALIAS)
+        # self.photoimage1=ImageTk.PhotoImage(img1)
+        # lb1img1 = Label(image=self.photoimage1,bg="#F2F2F2")
+        # lb1img1.place(x=300,y=100, width=500,height=100)
